@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>GPS App</title>
+
+<link href="https://unpkg.com/maplibre-gl@latest/dist/maplibre-gl.css" rel="stylesheet"/>
+<script src="https://unpkg.com/maplibre-gl@latest/dist/maplibre-gl.js"></script>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div id="map"></div>
+
+<!-- SEARCH -->
+<div id="searchBar">
+  <input id="searchBox" placeholder="Search destination..." />
+  <button onclick="searchDestination()">Go</button>
+</div>
+
+<!-- SPEED -->
+<div id="speedCircle">
+  <div id="speedValue">0</div>
+  <span>km/h</span>
+</div>
+
+<!-- CONTROLS -->
+<div id="controls">
+  <button id="pinBtn">📍</button>
+  <button onclick="resetNorth()">🧭</button>
+  <button onclick="toggleFollow()">🚗</button>
+  <button onclick="toggleView()">3D</button>
+</div>
+
+<!-- NAV BAR -->
+<div id="navInfo">
+  <div id="steps">No route yet</div>
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>

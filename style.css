@@ -1,0 +1,132 @@
+body {
+  margin: 0;
+  overflow: hidden;
+  font-family: Arial;
+  touch-action: none;
+}
+
+/* MAP */
+#map {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 100%;
+}
+
+/* SEARCH */
+#searchBar {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  right: 10px;
+  display: flex;
+  gap: 8px;
+  z-index: 10;
+}
+
+#searchBar input {
+  flex: 1;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  font-size: 16px;
+}
+
+#searchBar button {
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  background: #1e90ff;
+  color: white;
+}
+
+/* CONTROLS */
+#controls {
+  position: absolute;
+  right: 12px;
+  bottom: 120px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  z-index: 10;
+}
+
+#controls button {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  border: none;
+  background: rgba(0,0,0,0.75);
+  color: white;
+  font-size: 16px;
+}
+
+/* NAV BAR */
+#navInfo {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 12px;
+  background: rgba(0,0,0,0.85);
+  color: white;
+  font-size: 14px;
+}
+
+#steps {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* SPEED */
+#speedCircle {
+  position: absolute;
+  left: 15px;
+  bottom: 85px;
+
+  width: 80px;
+  height: 80px;
+
+  border-radius: 50%;
+  background: rgba(0,0,0,0.85);
+
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  z-index: 20;
+}
+
+#speedValue {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+#speedCircle span {
+  font-size: 12px;
+  opacity: 0.8;
+}
+
+/* ARROW */
+.arrow-wrapper {
+  width: 50px;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transform-origin: center;
+}
+
+.arrow {
+  width: 0;
+  height: 0;
+
+  border-left: 16px solid transparent;
+  border-right: 16px solid transparent;
+  border-bottom: 30px solid #ff2b2b;
+
+  filter: drop-shadow(0px 8px 8px rgba(0,0,0,0.45));
+}
